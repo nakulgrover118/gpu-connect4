@@ -1,0 +1,826 @@
+{
+  "result": "P2",
+  "moves": "33333444463221222244111110000600666655",
+  "names": {
+    "1": "Minimax",
+    "2": "Monte Carlo"
+  },
+  "winning_cells": [
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      0,
+      6
+    ]
+  ],
+  "history": [
+    {
+      "col": 3,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 127.516,
+      "work": "2401 threads, 540044 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        -6.0,
+        -5.0,
+        -4.0,
+        -2.0,
+        -4.0,
+        -5.0,
+        -6.0
+      ],
+      "player": 1,
+      "row": 0,
+      "ply": 1
+    },
+    {
+      "col": 3,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 97.007,
+      "work": "114688 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.3909,
+        0.4071,
+        0.4321,
+        0.4787,
+        0.4358,
+        0.4091,
+        0.3905
+      ],
+      "player": 2,
+      "row": 1,
+      "ply": 2
+    },
+    {
+      "col": 3,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 112.042,
+      "work": "2401 threads, 503667 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        -6.0,
+        -4.0,
+        -2.0,
+        -2.0,
+        -2.0,
+        -4.0,
+        -6.0
+      ],
+      "player": 1,
+      "row": 2,
+      "ply": 3
+    },
+    {
+      "col": 3,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 80.094,
+      "work": "114688 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.357,
+        0.3967,
+        0.4071,
+        0.4532,
+        0.4125,
+        0.3866,
+        0.3553
+      ],
+      "player": 2,
+      "row": 3,
+      "ply": 4
+    },
+    {
+      "col": 3,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 138.283,
+      "work": "2401 threads, 623035 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        -3.0,
+        -3.0,
+        -3.0,
+        0.0,
+        -3.0,
+        -3.0,
+        -3.0
+      ],
+      "player": 1,
+      "row": 4,
+      "ply": 5
+    },
+    {
+      "col": 4,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 89.469,
+      "work": "114688 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.4818,
+        0.4731,
+        0.4882,
+        0.4177,
+        0.4883,
+        0.4847,
+        0.4796
+      ],
+      "player": 2,
+      "row": 0,
+      "ply": 6
+    },
+    {
+      "col": 4,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 157.505,
+      "work": "2401 threads, 633017 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        -3.0,
+        -3.0,
+        -5.0,
+        -2.0,
+        4.0,
+        -5.0,
+        -5.0
+      ],
+      "player": 1,
+      "row": 1,
+      "ply": 7
+    },
+    {
+      "col": 4,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 100.457,
+      "work": "114688 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.3938,
+        0.4016,
+        0.3621,
+        0.3647,
+        0.5409,
+        0.3794,
+        0.3723
+      ],
+      "player": 2,
+      "row": 2,
+      "ply": 8
+    },
+    {
+      "col": 4,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 117.396,
+      "work": "2401 threads, 523992 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        -6.0,
+        -9.0,
+        -6.0,
+        -2.0,
+        4.0,
+        -6.0,
+        -4.0
+      ],
+      "player": 1,
+      "row": 3,
+      "ply": 9
+    },
+    {
+      "col": 6,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 65.705,
+      "work": "114688 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.4067,
+        0.506,
+        0.5109,
+        0.3638,
+        0.3932,
+        0.3387,
+        0.5985
+      ],
+      "player": 2,
+      "row": 0,
+      "ply": 10
+    },
+    {
+      "col": 3,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 41.767,
+      "work": "2401 threads, 241573 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        2.0,
+        6.0,
+        3.0,
+        8.0,
+        4.0,
+        -100007.0,
+        3.0
+      ],
+      "player": 1,
+      "row": 5,
+      "ply": 11
+    },
+    {
+      "col": 2,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 35.509,
+      "work": "98304 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.6317,
+        0.69,
+        0.699,
+        null,
+        0.6086,
+        0.3264,
+        0.5834
+      ],
+      "player": 2,
+      "row": 0,
+      "ply": 12
+    },
+    {
+      "col": 2,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 14.274,
+      "work": "2401 threads, 67676 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        6.0,
+        6.0,
+        14.0,
+        null,
+        12.0,
+        -100007.0,
+        6.0
+      ],
+      "player": 1,
+      "row": 1,
+      "ply": 13
+    },
+    {
+      "col": 1,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 6.121,
+      "work": "98304 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.0,
+        0.6206,
+        0.0,
+        null,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "player": 2,
+      "row": 0,
+      "ply": 14
+    },
+    {
+      "col": 2,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 22.706,
+      "work": "2401 threads, 87772 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        8.0,
+        10.0,
+        16.0,
+        null,
+        10.0,
+        -100007.0,
+        6.0
+      ],
+      "player": 1,
+      "row": 2,
+      "ply": 15
+    },
+    {
+      "col": 2,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 44.397,
+      "work": "98304 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.4429,
+        0.4288,
+        0.6234,
+        null,
+        0.4713,
+        0.3813,
+        0.4602
+      ],
+      "player": 2,
+      "row": 3,
+      "ply": 16
+    },
+    {
+      "col": 2,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 17.756,
+      "work": "2401 threads, 119787 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        4.0,
+        8.0,
+        14.0,
+        null,
+        6.0,
+        -100007.0,
+        8.0
+      ],
+      "player": 1,
+      "row": 4,
+      "ply": 17
+    },
+    {
+      "col": 2,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 29.928,
+      "work": "98304 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.527,
+        0.5074,
+        0.6029,
+        null,
+        0.5785,
+        0.3255,
+        0.5564
+      ],
+      "player": 2,
+      "row": 5,
+      "ply": 18
+    },
+    {
+      "col": 4,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 6.457,
+      "work": "2401 threads, 39904 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        12.0,
+        14.0,
+        null,
+        null,
+        24.0,
+        -100007.0,
+        14.0
+      ],
+      "player": 1,
+      "row": 4,
+      "ply": 19
+    },
+    {
+      "col": 4,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 30.111,
+      "work": "81920 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.5284,
+        0.5075,
+        null,
+        null,
+        0.5693,
+        0.3219,
+        0.5594
+      ],
+      "player": 2,
+      "row": 5,
+      "ply": 20
+    },
+    {
+      "col": 1,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 1.364,
+      "work": "2401 threads, 7439 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        22.0,
+        22.0,
+        null,
+        null,
+        null,
+        -100007.0,
+        18.0
+      ],
+      "player": 1,
+      "row": 1,
+      "ply": 21
+    },
+    {
+      "col": 1,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 11.849,
+      "work": "65536 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.4581,
+        0.5263,
+        null,
+        null,
+        null,
+        0.3027,
+        0.4929
+      ],
+      "player": 2,
+      "row": 2,
+      "ply": 22
+    },
+    {
+      "col": 1,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 0.331,
+      "work": "2401 threads, 3160 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        20.0,
+        20.0,
+        null,
+        null,
+        null,
+        -100007.0,
+        20.0
+      ],
+      "player": 1,
+      "row": 3,
+      "ply": 23
+    },
+    {
+      "col": 1,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 4.236,
+      "work": "65536 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.0,
+        0.583,
+        null,
+        null,
+        null,
+        0.0,
+        0.0
+      ],
+      "player": 2,
+      "row": 4,
+      "ply": 24
+    },
+    {
+      "col": 1,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 0.199,
+      "work": "2401 threads, 2755 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        18.0,
+        18.0,
+        null,
+        null,
+        null,
+        -100007.0,
+        12.0
+      ],
+      "player": 1,
+      "row": 5,
+      "ply": 25
+    },
+    {
+      "col": 0,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 8.335,
+      "work": "49152 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.6446,
+        null,
+        null,
+        null,
+        null,
+        0.3715,
+        0.542
+      ],
+      "player": 2,
+      "row": 0,
+      "ply": 26
+    },
+    {
+      "col": 0,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 0.076,
+      "work": "2401 threads, 645 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        14.0,
+        null,
+        null,
+        null,
+        null,
+        -100007.0,
+        14.0
+      ],
+      "player": 1,
+      "row": 1,
+      "ply": 27
+    },
+    {
+      "col": 0,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 5.788,
+      "work": "49152 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.7052,
+        null,
+        null,
+        null,
+        null,
+        0.0,
+        0.0
+      ],
+      "player": 2,
+      "row": 2,
+      "ply": 28
+    },
+    {
+      "col": 0,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 0.082,
+      "work": "2401 threads, 1054 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        12.0,
+        null,
+        null,
+        null,
+        null,
+        -100007.0,
+        6.0
+      ],
+      "player": 1,
+      "row": 3,
+      "ply": 29
+    },
+    {
+      "col": 6,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 12.385,
+      "work": "49152 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.7159,
+        null,
+        null,
+        null,
+        null,
+        0.4509,
+        0.7614
+      ],
+      "player": 2,
+      "row": 1,
+      "ply": 30
+    },
+    {
+      "col": 0,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 0.048,
+      "work": "2401 threads, 525 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        -100001.0,
+        null,
+        null,
+        null,
+        null,
+        -100007.0,
+        -100001.0
+      ],
+      "player": 1,
+      "row": 4,
+      "ply": 31
+    },
+    {
+      "col": 0,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 7.434,
+      "work": "49152 playouts",
+      "kind": "winrate",
+      "scores": [
+        0.8118,
+        null,
+        null,
+        null,
+        null,
+        0.3987,
+        0.735
+      ],
+      "player": 2,
+      "row": 5,
+      "ply": 32
+    },
+    {
+      "col": 6,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 0.026,
+      "work": "2401 threads, 38 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        -100007.0,
+        -100003.0
+      ],
+      "player": 1,
+      "row": 2,
+      "ply": 33
+    },
+    {
+      "col": 6,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 3.455,
+      "work": "32768 playouts",
+      "kind": "winrate",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.3756,
+        0.8727
+      ],
+      "player": 2,
+      "row": 3,
+      "ply": 34
+    },
+    {
+      "col": 6,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 0.076,
+      "work": "2401 threads, 6 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        -100007.0,
+        -100005.0
+      ],
+      "player": 1,
+      "row": 4,
+      "ply": 35
+    },
+    {
+      "col": 6,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 2.094,
+      "work": "32768 playouts",
+      "kind": "winrate",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.5004,
+        1.0
+      ],
+      "player": 2,
+      "row": 5,
+      "ply": 36
+    },
+    {
+      "col": 5,
+      "name": "Minimax",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 0.02,
+      "work": "2401 threads, 0 nodes, 8-ply",
+      "kind": "minimax",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        -100007.0,
+        null
+      ],
+      "player": 1,
+      "row": 0,
+      "ply": 37
+    },
+    {
+      "col": 5,
+      "name": "Monte Carlo",
+      "device": "GPU 0: CPU emulation (no CUDA toolkit)",
+      "backend": "CPU-emulation",
+      "ms": 0.022,
+      "work": "16384 playouts",
+      "kind": "winrate",
+      "scores": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        1.0,
+        null
+      ],
+      "player": 2,
+      "row": 1,
+      "ply": 38
+    }
+  ]
+}
